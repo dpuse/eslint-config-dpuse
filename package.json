@@ -1,6 +1,6 @@
 {
     "name": "@dpuse/eslint-config-dpuse",
-    "version": "1.1.110",
+    "version": "1.1.111",
     "private": false,
     "description": "Common ESLint configuration used across DPUse projects.",
     "license": "MIT",
@@ -38,7 +38,6 @@
     },
     "prettier": "@dpuse/dpuse-development/prettierrc",
     "allowScripts": {
-        "unrs-resolver@1.11.1": true,
         "fsevents@2.3.3": true
     },
     "scripts": {
@@ -58,21 +57,21 @@
     "dependencies": {
         "@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
         "@eslint/js": "^10.0.1",
-        "eslint-config-prettier": "^10.1.9",
-        "eslint-import-resolver-typescript": "^4.4.5",
-        "eslint-plugin-import-x": "^4.18.1",
+        "eslint-config-prettier": "^10.2.0",
+        "eslint-import-resolver-typescript": "^4.4.6",
+        "eslint-plugin-import-x": "^4.19.0",
         "eslint-plugin-n": "^18.6.0",
         "eslint-plugin-regexp": "^3.3.3",
         "eslint-plugin-unicorn": "^80.0.0",
-        "globals": "^17.14.0",
-        "typescript-eslint": "^8.74.0"
+        "globals": "^17.15.0",
+        "typescript-eslint": "^8.75.0"
     },
     "devDependencies": {
-        "@dpuse/dpuse-development": "^1.1.105",
+        "@dpuse/dpuse-development": "^1.1.110",
         "@types/node": "^26.6.11",
         "@vitest/coverage-v8": "^5.1.2",
         "eslint": "^10.16.0",
-        "prettier": "^3.10.1",
+        "prettier": "^3.10.2",
         "typescript": "^6.0.3",
         "vitest": "^5.1.2"
     }
