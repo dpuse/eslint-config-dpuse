@@ -30,7 +30,7 @@ This [package](https://www.npmjs.com/package/@dpuse/eslint-config-dpuse) is avai
 npm install -D @dpuse/eslint-config-dpuse eslint
 ```
 
-_Requires [Node.js](https://nodejs.org/) 24 or later, [npm](https://www.npmjs.com/) 12 or later, and `eslint` 10.16.0 or later as a peer dependency._
+_Requires [Node.js](https://nodejs.org/) 26 or later, [npm](https://www.npmjs.com/) 12 or later, and `eslint` 10.16.0 or later as a peer dependency._
 
 > [!WARNING]
 > Built for DPUse projects and their conventions. You are welcome to use or adapt it, but it may change without notice to suit DPUse.
